@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+*.env
+
+# Logs
+*.log
+logs/
+app/logs/app.log
+
+# Data
+app/data/*.json
+
+# Images
+app/images/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test outputs
+*.coverage
+htmlcov/
+
+# Others
+*.sqlite3
+*.db
+
+# Node (if any)
+node_modules/
+
+# Jupyter
+*.ipynb_checkpoints
+
+# Git
+.git/
